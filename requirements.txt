@@ -1,0 +1,8 @@
+#20261210_kpopmodder: Windows Python 3.10의 CPU 추론 경로를 재현한다.
+basic-pitch==0.4.0
+onnxruntime==1.20.1
+numpy==1.26.4
+scipy==1.13.1
+librosa==0.10.2.post1
+numba==0.60.0
+pywebview==6.2.1

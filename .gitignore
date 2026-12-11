@@ -1,0 +1,7 @@
+#20261210_kpopmodder: 사용자 음원·결과와 재생성 가능한 전용 환경을 소스 배포에서 제외한다.
+.venv/
+__pycache__/
+*.py[cod]
+outputs/
+work/
+web/node_modules/
